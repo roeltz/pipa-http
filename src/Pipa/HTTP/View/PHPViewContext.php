@@ -16,7 +16,7 @@ class PHPViewContext {
 	public $dispatch;
 	public $user;
 
-	function __construct($file, $viewsDir, Dispatch $dispatch = null, $data = array(), array $options = array()) {
+	function __construct($file, $viewsDir, ?Dispatch $dispatch = null, $data = array(), array $options = array()) {
 		$this->file = $file;
 		$this->viewsDir = $viewsDir;
 		$this->dispatch = $dispatch;

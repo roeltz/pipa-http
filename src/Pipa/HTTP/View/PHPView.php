@@ -9,7 +9,7 @@ class PHPView implements View {
 
 	protected $filters = array();
 
-	function __construct(Filter $filter = null) {
+	function __construct(?Filter $filter = null) {
 		if ($filter) {
 			$this->addFilter($filter);
 		}

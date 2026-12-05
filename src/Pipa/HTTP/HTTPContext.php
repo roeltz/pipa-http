@@ -11,7 +11,7 @@ class HTTPContext extends Context {
 
 	const CONTEXT_ID = 'http';
 
-	function dispatch(Router $router, View $view, Request $request = null, Response $response = null) {
+	function dispatch(Router $router, View $view, ?Request $request = null, ?Response $response = null) {
 		ErrorHandler::setContext(self::CONTEXT_ID);
 
 		if (!$request)
